@@ -1,0 +1,36 @@
+# Assignment-named originals — clean copies are committed instead
+HoehlerDSC540TermProject*.ipynb
+
+# Raw and intermediate data files
+Sleep tracking*.csv
+df_mrh_ts.csv
+all_holiday.csv
+holiday_raw.csv
+holiday2raw.csv
+
+# Assignment documents
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*backup*
+
+# Environment
+.env
+*.env
+
+# Project meta (not for public repo)
+CLAUDE.md
+PROJECT_STATE.md
+NOTEBOOKS_PLAN.md
+.claude/
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
